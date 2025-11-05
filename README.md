@@ -1,0 +1,1 @@
+# meu_projeto_local_git
